@@ -1,4 +1,4 @@
-Welcome to th eMaxlo API documentation.
+Welcome to the Maxlo API documentation.
 
 This documentation covers the REST API for the Maxlo media management system.
 
