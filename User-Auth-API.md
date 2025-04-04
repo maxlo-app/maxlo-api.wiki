@@ -54,7 +54,7 @@ None
 ## Logout
 Disable the current session.
 
-  POST /api/1/user/logout
+    POST /api/1/user/logout
 
 #### Request Authentication
 
@@ -73,7 +73,7 @@ Successfully disabled the session_key.
 ## User Information
 Get information about the logged in user.
 
-  GET /api/1/user/current
+    GET /api/1/user/current
 
 #### Request Authentication
 
