@@ -43,17 +43,17 @@ active media file in that volume.
 
 - **signed_opts** - _object_ - (optional) Signed options to upload the file.
 
-- - **host** - _string_ - Host for the upload
+  - **host** - _string_ - Host for the upload
 
-- - **method** - _string_ - Method for the upload
+  - **method** - _string_ - Method for the upload
 
-- - **path** - _string_ - Path for the upload
+  - **path** - _string_ - Path for the upload
 
-- - **host** - _string_ - Host for the upload
+  - **host** - _string_ - Host for the upload
 
-- - **url** - _string_ - Complete url for the upload
+  - **url** - _string_ - Complete url for the upload
 
-- - **headers** - _object_ - Key value object of headers to include in the
+  - **headers** - _object_ - Key value object of headers to include in the
 upload.
 
 - **s3_bucket_id** - _number_ - (optional) Bucket ID for the upload.
@@ -150,17 +150,17 @@ Success
 
 - **signed_opts** - _object_ - (optional) Signed options to upload the file.
 
-- - **host** - _string_ - Host for the upload
+  - **host** - _string_ - Host for the upload
 
-- - **method** - _string_ - Method for the upload
+  - **method** - _string_ - Method for the upload
 
-- - **path** - _string_ - Path for the upload
+  - **path** - _string_ - Path for the upload
 
-- - **host** - _string_ - Host for the upload
+  - **host** - _string_ - Host for the upload
 
-- - **url** - _string_ - Complete url for the upload
+  - **url** - _string_ - Complete url for the upload
 
-- - **headers** - _object_ - Key value object of headers to include in the
+  - **headers** - _object_ - Key value object of headers to include in the
 upload.
 
 <!-- -->
