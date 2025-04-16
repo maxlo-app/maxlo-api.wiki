@@ -9,9 +9,9 @@ All calls are made on the standard api endpoint:
 Retrieve a code to trade for a user_session_key for future communication
 with the API. Will generate an email to the specified address to
 authenticate the user. The email will contain a verification code that
-should be entered to receieve a user_ession_key for access to the API.
+should be entered to receive a user_session_key for access to the API.
 
-    POST /api/1/email_code
+    POST /api/1/user/email_code
 
 #### Request Authentication
 
@@ -25,13 +25,10 @@ None
 
     200 OK
 
-## Get Login Code
-Retrieve a code to trade for a user_session_key for future communication
-with the API. Will generate an email to the specified address to
-authenticate the user. The email will contain a verification code that
-should be entered to receieve a user_ession_key for access to the API.
+## Get Email Session
+Trade a email and code for a user_session_key.
 
-    POST /api/1/email_login
+    POST /api/1/user/email_login
 
 #### Request Authentication
 
@@ -41,7 +38,7 @@ None
 
 **email** - _string_ - Email address of user to authenticate
 
-**login_code** - _string_ - Login code recieved by the user over email
+**login_code** - _string_ - Login code received by the user over email
 
 #### Responses
 
@@ -103,4 +100,3 @@ None
     403 Forbidden
 
 Not logged in
-
