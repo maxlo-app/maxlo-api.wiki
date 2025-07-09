@@ -22,10 +22,15 @@ Initiates a multipart upload process, returning necessary information to upload 
 #### Request Body
 
 **file_size** - _number_ - The total size of the file to be uploaded.
+
 **file_hash** - _string_ - The hash of the file.
+
 **part_list** - _array of object_ - An array of objects, each describing a part of the file.
+
   - **part_num** - _number_ - The part number.
+
   - **part_size** - _number_ - The size of the part.
+
   - **part_hash** - _string_ - The hash of the part.
 
 #### Responses
@@ -62,11 +67,17 @@ Finalizes a multipart upload after all parts have been uploaded.
 #### Request Body
 
 **file_size** - _number_ - The total size of the file.
+
 **file_hash** - _string_ - The hash of the file.
+
 **s3_bucket_id** - _number_ - The ID of the S3 bucket where the object was uploaded.
+
 **upload_id** - _string_ - The upload ID obtained from the `Start Multipart Upload` endpoint.
+
 **part_list** - _array of object_ - An array of objects, each describing a part of the file.
+
   - **part_num** - _number_ - The part number.
+
   - **etag** - _string_ - The ETag of the uploaded part.
 
 #### Responses

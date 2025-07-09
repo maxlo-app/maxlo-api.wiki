@@ -11,15 +11,15 @@ Get upload parameters for a list of files.
 
     POST /device/1/media_grant/:media_grant_id/upload
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _string_ - The media grant ID.
 
-#### Request Body
+### Request Body
 
 **file_list** - _array of object_ - Array of files to upload.
 
@@ -27,7 +27,7 @@ Get upload parameters for a list of files.
 
 - **file_size** - _number_ - The size of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -60,21 +60,23 @@ Registers an S3 object with the system. This is typically called after a file ha
 
     POST /device/1/media_grant/:media_grant_id/s3_object
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _string_ - The media grant ID.
 
-#### Request Body
+### Request Body
 
 **s3_bucket_id** - _number_ - The ID of the S3 bucket where the object was uploaded.
+
 **file_hash** - _string_ - The hash of the file.
+
 **file_size** - _number_ - The size of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
