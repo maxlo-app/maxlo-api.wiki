@@ -10,15 +10,15 @@ Take a list of hashes and get upload parameters for those files.
 
     POST /api/1/volume/<volume_id>/upload
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **volume_id** - _number_ - Volume to upload file hash for.
 
-#### Request Body
+### Request Body
 
 **file_list** - _array of object_ - Array of files to upload
 
@@ -26,7 +26,7 @@ Take a list of hashes and get upload parameters for those files.
 
 - **file_size** - _number_ - The size of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -71,15 +71,15 @@ Confirm an upload is complete for a single s3 object.
 
     POST /api/1/volume/<volume_id>/s3_object
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **volume_id** - _number_ - Volume to upload file hash for.
 
-#### Request Body
+### Request Body
 
 **s3_bucket_id** - _number_ - The `s3_bucket_id` from the upload list.
 
@@ -87,7 +87,7 @@ Confirm an upload is complete for a single s3 object.
 
 **file_size** - _number_ - The size of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -107,15 +107,15 @@ parts list correctly.
 
     POST /api/1/volume/<volume_id>/multipart
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **volume_id** - _number_ - Volume to upload file hash for.
 
-#### Request Body
+### Request Body
 
 **file_hash** - _string_ - The hash of the file.
 
@@ -127,7 +127,7 @@ parts list correctly.
 
 - **part_size** - _number_ - The size of the part.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -173,15 +173,15 @@ Complete a multipart upload for an object.
 
     POST /api/1/volume/<volume_id>/multipart_complete
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **volume_id** - _number_ - Volume to upload file hash for.
 
-#### Request Body
+### Request Body
 
 **file_hash** - _string_ - The hash of the file.
 
@@ -197,7 +197,7 @@ Complete a multipart upload for an object.
 
 - **part_size** - _number_ - The size of the part.
 
-#### Responses
+### Responses
 
     201 Created
 

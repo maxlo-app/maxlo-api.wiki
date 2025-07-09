@@ -11,19 +11,19 @@ Check a list of hashes to see if they are available for download.
 
     POST /device/1/media_grant/:media_grant_id/download
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _string_ - The media grant ID.
 
-#### Request Body
+### Request Body
 
 **hash_list** - _array of string_ - Array of hashes to check.
 
-#### Responses
+### Responses
 
     200 OK
 

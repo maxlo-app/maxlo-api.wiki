@@ -12,15 +12,15 @@ given your authentication key.  `volume_id` is a  stable identifiers but
 
     GET /api/1/org/<org_id>/volume
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **org_id** - _number_ - An org the user has permissions in.
 
-#### Responses
+### Responses
 
     200 OK
 

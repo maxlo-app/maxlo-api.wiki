@@ -11,19 +11,19 @@ Check if a device is already registered to an organization.
 
     POST /app/1/org/:org_id/device_check
 
-#### Request Authentication
+### Request Authentication
 
 **app_secret_key** - _string_ - App secret key, provided in query string or body.
 
-#### Request Path
+### Request Path
 
 **org_id** - _number_ - The organization ID.
 
-#### Request Body
+### Request Body
 
 **machine_id** - _string_ - The machine ID of the device.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -44,21 +44,21 @@ Register a new device to an organization.
 
     POST /app/1/org/:org_id/device_register
 
-#### Request Authentication
+### Request Authentication
 
 **app_secret_key** - _string_ - provided in query string or body.
 
-#### Request Path
+### Request Path
 
 **org_id** - _number_ - The organization ID.
 
-#### Request Body
+### Request Body
 
 **machine_id** - _string_ - The machine ID of the device.
 
 **device_name** - _string_ - The name of the device.
 
-#### Responses
+### Responses
 
     200 OK
 

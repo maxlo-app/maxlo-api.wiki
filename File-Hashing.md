@@ -15,7 +15,7 @@ that to ensure multipart files have file integrity by hashing those hashes.
 The Maxlo backend enforces all these requirements before providing signed
 upload URLs.
 
-#### Part Requirements
+### Part Requirements
 
 * Between 3 and 999 file parts.
 * All parts must be the same size except for the last part that may be smaller.
@@ -27,7 +27,7 @@ Additionally, you must have an active file in the appropriate volume to create
 a multipart upload.  We do not support uploading expired versions of multipart
 files at this time.
 
-#### Multipart Hashing
+### Multipart Hashing
 
 Calculate the chunk size (see below) and then hash each part independantly.
 Record the `part_hash` and `part_size`.  Combine all the bytes of the

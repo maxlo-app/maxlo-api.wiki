@@ -10,15 +10,15 @@ Create a new file in the volume. See [File Hashing](wiki/File-Hashing) for detai
 
     POST /device/1/media_grant/<media_grant_id>/media
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _number_ - ID of the media grant.
 
-#### Request Body
+### Request Body
 
 **media_path** - _string_ - The path for the file.
 
@@ -30,7 +30,7 @@ Create a new file in the volume. See [File Hashing](wiki/File-Hashing) for detai
 
 **mtime** - _string_ - The ISO8601 string of the ctime of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -75,24 +75,24 @@ Update an existing media file. Implicitly undeletes the file.
 
     POST /device/1/media_grant/<media_grant_id>/media/<media_id>
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _number_ - ID of the media grant.
 
 **media_id** - _number_ - ID of the media file to update.
 
-#### Request Body
+### Request Body
 
 **file_hash** - _string_ - The hash of the file.
 **file_size** - _number_ - The size of the file.
 **ctime** - _string_ - The ISO8601 string of the ctime of the file.
 **mtime** - _string_ - The ISO8601 string of the ctime of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -109,17 +109,17 @@ Delete an existing media file.
 
     DELETE /device/1/media_grant/<media_grant_id>/media/<media_id>
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _number_ - ID of the media grant.
 
 **media_id** - _number_ - ID of the media file.
 
-#### Responses
+### Responses
 
     200 OK
 

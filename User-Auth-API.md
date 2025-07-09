@@ -13,15 +13,15 @@ should be entered to receive a user_session_key for access to the API.
 
     POST /api/1/user/email_code
 
-#### Request Authentication
+### Request Authentication
 
 None
 
-#### Request Arguments
+### Request Arguments
 
 **email** - _string_ - Email address of user to authenticate
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -30,17 +30,17 @@ Trade a email and code for a user_session_key.
 
     POST /api/1/user/email_login
 
-#### Request Authentication
+### Request Authentication
 
 None
 
-#### Request Arguments
+### Request Arguments
 
 **email** - _string_ - Email address of user to authenticate
 
 **login_code** - _string_ - Login code received by the user over email
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -53,15 +53,15 @@ Disable the current session.
 
     POST /api/1/user/logout
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Arguments
+### Request Arguments
 
 None
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -72,15 +72,15 @@ Get information about the logged in user.
 
     GET /api/1/user/current
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Arguments
+### Request Arguments
 
 None
 
-#### Responses
+### Responses
 
     200 OK
 

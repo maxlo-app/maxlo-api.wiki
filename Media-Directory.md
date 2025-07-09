@@ -12,17 +12,17 @@ the file does not change it's `media_id`.
 
     GET /api/1/media/find
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Arguments
+### Request Arguments
 
 **volume_id** - _number_ - Volume to search
 
 **media_path** - _string_ - Path to search for media.  Case-insensitive.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -61,17 +61,17 @@ Retreieve the files and directories at a particular path.
 
     GET /api/1/media/dir
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Arguments
+### Request Arguments
 
 **volume_id** - _number_ - Volume to search
 
 **prefix_path** - _string_ - Prefix to search for media.  (Case insenstive)
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -113,19 +113,19 @@ Retreieve the details of a particular file.
 
     GET /api/1/media/<media_id>
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_id** - _number_ - Media ID for the file.
 
-#### Request Arguments
+### Request Arguments
 
 **volume_id** - _number_ - Volume containing the media object.
 
-#### Responses
+### Responses
 
     200 OK
 

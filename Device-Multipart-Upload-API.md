@@ -11,15 +11,15 @@ Initiates a multipart upload process, returning necessary information to upload 
 
     POST /device/1/media_grant/:media_grant_id/multipart
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _string_ - The media grant ID.
 
-#### Request Body
+### Request Body
 
 **file_size** - _number_ - The total size of the file to be uploaded.
 
@@ -33,7 +33,7 @@ Initiates a multipart upload process, returning necessary information to upload 
 
   - **part_hash** - _string_ - The hash of the part.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -56,15 +56,15 @@ Finalizes a multipart upload after all parts have been uploaded.
 
     POST /device/1/media_grant/:media_grant_id/multipart_complete
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_grant_id** - _string_ - The media grant ID.
 
-#### Request Body
+### Request Body
 
 **file_size** - _number_ - The total size of the file.
 
@@ -80,7 +80,7 @@ Finalizes a multipart upload after all parts have been uploaded.
 
   - **etag** - _string_ - The ETag of the uploaded part.
 
-#### Responses
+### Responses
 
     201 Created
 

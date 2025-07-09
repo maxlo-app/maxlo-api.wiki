@@ -11,11 +11,11 @@ Get information about the current device.
 
     POST /device/1/current
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Responses
+### Responses
 
     200 OK
 

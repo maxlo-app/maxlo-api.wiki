@@ -10,11 +10,11 @@ Create a new file in the volume. See [File Hashing](wiki/File-Hashing) for detai
 
     POST /api/1/media
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Body
+### Request Body
 
 **volume_id** - _number_ - Volume to contain the new file.
 
@@ -29,7 +29,7 @@ Create a new file in the volume. See [File Hashing](wiki/File-Hashing) for detai
 **mtime** - _string_ - The ISO8601 string of the ctime of the file.
 
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -53,15 +53,15 @@ Update an existing media file.  Implicitly undeletes the file.
 
     POST /api/1/media/<media_id>
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_id** - _number_ - ID of the media file.
 
-#### Request Body
+### Request Body
 
 **volume_id** - _number_ - Volume to containing the file.
 
@@ -75,7 +75,7 @@ Update an existing media file.  Implicitly undeletes the file.
 
 **mtime** - _string_ - The ISO8601 string of the ctime of the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -91,19 +91,19 @@ Delete an existing media file.
 
     DELETE /api/1/media/<media_id>
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_id** - _number_ - ID of the media file.
 
-#### Request Arguments
+### Request Arguments
 
 **volume_id** - _number_ - Volume to containing the file.
 
-#### Responses
+### Responses
 
     200 OK
 
@@ -119,19 +119,19 @@ Undelete an existing media file.  Does not modify any other properties.
 
     POST /api/1/media/<media_id>/undelete
 
-#### Request Authentication
+### Request Authentication
 
 **user_session_key** - _string_ - provided in query string or body
 
-#### Request Path
+### Request Path
 
 **media_id** - _number_ - ID of the media file.
 
-#### Request Arguments
+### Request Arguments
 
 **volume_id** - _number_ - Volume to containing the file.
 
-#### Responses
+### Responses
 
     200 OK
 

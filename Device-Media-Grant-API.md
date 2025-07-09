@@ -11,15 +11,15 @@ Get a list of media grants for the device.
 
     POST /device/1/media_grant
 
-#### Request Authentication
+### Request Authentication
 
 **device_session_key** - _string_ - provided in query string or body
 
-#### Request Body
+### Request Body
 
 **version** - _string_ - (optional) The version of the device client.
 
-#### Responses
+### Responses
 
     200 OK
 
