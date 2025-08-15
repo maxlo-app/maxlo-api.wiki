@@ -2,14 +2,16 @@ Welcome to the Maxlo API documentation.
 
 This documentation covers the REST API for the Maxlo media management system.
 
-[User Authentication](wiki/User-Auth-API)
+[App Device Onboarding API](wiki/App-Device-Onboarding-API)
 
-[Volume List](wiki/Volume-List)
+[Device API](wiki/Device-API)
 
-[Media Directory](wiki/Media-Directory)
+[Device Media Grant API](wiki/Device-Media-Grant-API)
 
-[Media Edit](wiki/Media-Edit)
+[Device Media Edit API](wiki/Device-Media-Edit-API)
 
-[Media Upload](wiki/Media-Upload)
+[Device Upload API](wiki/Device-Upload-API)
+
+[Device Download API](wiki/Device-Download-API)
 
 [File Hashing](wiki/File-Hashing)
